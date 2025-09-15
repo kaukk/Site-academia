@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academia PowerFit - Sua Melhor Versão Começa Aqui</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Power<span class="logo-highlight">Fit</span></a>
+            <ul class="nav-links">
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#unidades">Unidades</a></li>
+                <li><a href="#horarios">Horários</a></li>
+                <li><a href="#planos">Planos</a></li>
+                <li><a href="#sobre">Sobre Nós</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <button class="menu-hamburguer" id="menu-hamburguer">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <video class="hero-video" autoplay muted loop playsinline>
+                <source src="video/videoilustrativo.mp4" type="video/mp4">
+                Seu navegador não suporta a tag de vídeo.
+            </video>
+            
+            <div class="hero-content">
+                <h1>Sua melhor versão começa aqui.</h1>
+                <p>Equipamentos de ponta, os melhores instrutores e um ambiente motivador para você alcançar seus objetivos.</p>
+                <a href="#planos" class="cta-button">Conheça Nossos Planos</a>
+            </div>
+        </section>
+
+        <section id="servicos" class="container">
+            <h2>Nossas Modalidades</h2>
+            <div class="servicos-grid">
+                <div class="servico-card">
+                    <i class="fas fa-dumbbell"></i>
+                    <h3>Musculação</h3>
+                    <p>Treinamento de força completo com equipamentos modernos e acompanhamento profissional.</p>
+                </div>
+                <div class="servico-card">
+                    <i class="fas fa-person-running"></i>
+                    <h3>Cross Training</h3>
+                    <p>Aulas de alta intensidade para máxima performance, resistência e queima de calorias.</p>
+                </div>
+                <div class="servico-card">
+                    <i class="fas fa-heart-pulse"></i>
+                    <h3>Aulas de Spinning</h3>
+                    <p>Pedale em grupo com muita energia e música contagiante para melhorar seu cardio.</p>
+                </div>
+                 <div class="servico-card">
+                    <i class="fas fa-spa"></i>
+                    <h3>Yoga e Pilates</h3>
+                    <p>Aulas para fortalecer corpo e mente, melhorando flexibilidade, postura e bem-estar.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="unidades" class="container">
+            <h2>Nossas Unidades</h2>
+            <div class="unidades-grid">
+                <div class="unidade-card">
+                    <img src="image/academiacentro.jpg" alt="Fachada da unidade Centro">
+                    <h3>Unidade Centro</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Av. Principal, 123 - Centro</p>
+                    <p><i class="fas fa-phone"></i> (11) 98765-4321</p>
+                    <p><i class="fas fa-clock"></i> Seg-Sex: 06h-23h | Sáb: 08h-18h</p>
+                </div>
+                <div class="unidade-card">
+                    <img src="image/academiapraia.jpg" alt="Fachada da unidade Praia">
+                    <h3>Unidade Praia</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Rua da Orla, 456 - Beira Mar</p>
+                    <p><i class="fas fa-phone"></i> (11) 98765-1122</p>
+                    <p><i class="fas fa-clock"></i> Seg-Sex: 05h-22h | Sáb: 07h-17h</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="horarios" class="container">
+            <h2>Grade de Horários</h2>
+            <p>Confira nossa programação semanal de aulas em grupo. A musculação funciona durante todo o horário de abertura.</p>
+            <div class="horarios-table-container">
+                <table class="horarios-table">
+                    <thead>
+                        <tr>
+                            <th>Horário</th>
+                            <th>Segunda</th>
+                            <th>Terça</th>
+                            <th>Quarta</th>
+                            <th>Quinta</th>
+                            <th>Sexta</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>07:00</td>
+                            <td>Yoga</td>
+                            <td>Spinning</td>
+                            <td>Yoga</td>
+                            <td>Spinning</td>
+                            <td>Pilates</td>
+                        </tr>
+                        <tr>
+                            <td>18:00</td>
+                            <td>Cross Training</td>
+                            <td>Funcional</td>
+                            <td>Cross Training</td>
+                            <td>Funcional</td>
+                            <td>Cross Training</td>
+                        </tr>
+                        <tr>
+                            <td>19:00</td>
+                            <td>Spinning</td>
+                            <td>Pilates</td>
+                            <td>Spinning</td>
+                            <td>Pilates</td>
+                            <td>Zumba</td>
+                        </tr>
+                         <tr>
+                            <td>20:00</td>
+                            <td>Boxe</td>
+                            <td>Jiu-Jitsu</td>
+                            <td>Boxe</td>
+                            <td>Jiu-Jitsu</td>
+                            <td>Muay Thai</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+
+        <section id="planos" class="container">
+            <h2>Escolha o Plano Ideal</h2>
+            <div class="planos-grid">
+                <div class="plano-card">
+                    <h3>Plano Mensal</h3>
+                    <div class="plano-preco">
+                        R$129<span class="preco-mes">/mês</span>
+                    </div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Acesso à musculação</li>
+                        <li><i class="fas fa-check"></i> Aulas em grupo ilimitadas</li>
+                        <li><i class="fas fa-times"></i> Sem avaliação física inclusa</li>
+                        <li><i class="fas fa-times"></i> Acesso a 1 unidade</li>
+                    </ul>
+                    <a href="#" class="cta-button-plano">Matricule-se</a>
+                </div>
+                <div class="plano-card popular">
+                    <span class="popular-tag">Mais Popular</span>
+                    <h3>Plano Anual</h3>
+                    <div class="plano-preco">
+                        R$99<span class="preco-mes">/mês</span>
+                    </div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Acesso à musculação</li>
+                        <li><i class="fas fa-check"></i> Aulas em grupo ilimitadas</li>
+                        <li><i class="fas fa-check"></i> 2 avaliações físicas anuais</li>
+                        <li><i class="fas fa-check"></i> Acesso a todas as unidades</li>
+                    </ul>
+                    <a href="#" class="cta-button-plano">Matricule-se</a>
+                </div>
+            </div>
+        </section>
+        
+        <section id="sobre" class="container sobre-nos">
+            <div class="sobre-imagem">
+                 <img src="image/equipe.jpg" alt="Equipe da Academia PowerFit">
+            </div>
+            <div class="sobre-texto">
+                <h2>Mais que uma Academia, uma Família Movida a Resultados</h2>
+                <p>A PowerFit nasceu da certeza de que o ambiente de treino é tão importante quanto o próprio exercício. Mais do que um espaço com equipamentos de ponta, construímos uma comunidade vibrante onde cada aluno é incentivado a superar seus próprios limites. Aqui, você encontrará o apoio de instrutores dedicados e a energia contagiante de pessoas que, como você, buscam a evolução diária. Junte-se a nós e descubra a força de treinar em família.</p>
+            </div>
+        </section>
+
+        <section id="contato" class="container">
+            <h2>Entre em Contato</h2>
+            <p class="subtitulo-contato">Ficou com alguma dúvida ou quer agendar uma visita? Fale conosco!</p>
+            <div class="contato-wrapper">
+                <div class="contato-info">
+                    <h3>Nossas Informações</h3>
+                    <div class="info-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p>(11) 91234-5678</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>E-mail</h4>
+                            <p>contato@powerfit.com.br</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Unidade Centro</h4>
+                            <p>Av. Principal, 123 - Centro</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                
+                </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Academia PowerFit. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
